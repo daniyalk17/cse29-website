@@ -1,6 +1,6 @@
 # Daniyal Khan
 
-![My photo](./saysosays.jpg)
+![My photo](./saysosayscat.jpg)
 
 * Major: Computer Engineering
 * Status: In need of a j*b
