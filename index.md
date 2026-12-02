@@ -5,4 +5,4 @@ This site is for **Lab 10**. Click below to learn about me.
 [About me](aboutme.md)
 
 
-![tsukoyomi]()
+![tsukoyomi](mandala.gif)
